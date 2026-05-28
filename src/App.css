@@ -1,0 +1,245 @@
+.container {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e3e0e0;
+}
+
+.form-box {
+  width: 700px;
+
+  background: rgb(255, 255, 255);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px
+    rgba(84, 83, 83, 0.1);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.progress-section {
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2563eb;
+  transition: 0.3s;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.next-btn,
+.back-btn,
+.submit-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.next-btn {
+  background: #2563eb;
+}
+
+.back-btn {
+  background: #555;
+}
+
+.submit-btn {
+  background: green;
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.password-box {
+  position: relative;
+}
+
+.toggle-btn {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  cursor: pointer;
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.review-box p {
+  margin-bottom: 12px;
+}
+
+.success-box {
+  width: 700px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: green;
+  background-color:#e3e0e0;
+  background: #ffffff;
+  margin-left: 400px;
+  margin-top: 100px;
+  box-shadow: 0 1px 15px rgb(185, 181, 181);
+  border-radius: 25px;
+}
+.date-picker {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.react-datepicker {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.react-datepicker__header {
+  background: #2563eb;
+  color: rgb(17, 15, 15);
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header {
+  color: rgb(255, 255, 255);
+}
+
+.react-datepicker__day--selected {
+  background: #2563eb;
+}
+.tag{
+  color: rgb(47, 45, 45);
+  padding: 10px;
+}
+@media screen and (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  .form-box {
+    width: 100%;
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .input-group input {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .next-btn,
+  .back-btn,
+  .submit-btn {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .success-box {
+    width: 90%;
+    height: auto;
+    padding: 40px 20px;
+    margin: 50px auto;
+    text-align: center;
+  }
+
+  .tag {
+    text-align: center;
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .form-box {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .progress-section p {
+    font-size: 14px;
+  }
+
+  .input-group label {
+    font-size: 14px;
+  }
+
+  .input-group input {
+    font-size: 13px;
+  }
+
+  .toggle-btn {
+    font-size: 12px;
+    top: 14px;
+  }
+
+  .review-box p {
+    font-size: 14px;
+  }
+
+  .success-box h1 {
+    font-size: 24px;
+  }
+
+  .success-box p {
+    font-size: 14px;
+  }
+}
