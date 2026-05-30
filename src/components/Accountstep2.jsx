@@ -9,9 +9,12 @@ export default function Accountstep2({
   const [showPassword, setShowPassword] =
     useState(false);
 
-  const emailError =
-    !formData.email.includes("@") &&
-    formData.email !== "";
+  const emailRegex =
+  /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+const emailError =
+  formData.email !== "" &&
+  !emailRegex.test(formData.email);
 
   const passwordError =
     formData.password.length > 0 &&
@@ -23,10 +26,10 @@ export default function Accountstep2({
       formData.confirmPassword;
 
   const isValid =
-    formData.email.includes("@") &&
-    formData.password.length >= 8 &&
-    formData.password ===
-      formData.confirmPassword;
+  emailRegex.test(formData.email) &&
+  formData.password.length >= 8 &&
+  formData.password ===
+    formData.confirmPassword;
 
   const handleNext = (event) => {
     event.preventDefault();
